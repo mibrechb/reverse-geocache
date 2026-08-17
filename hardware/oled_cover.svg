@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_0" data-name="0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 53.909 76.509">
+  <g id="CIRCLE">
+    <circle cx="5.354" cy="71.154" r="3" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="CIRCLE-2" data-name="CIRCLE">
+    <circle cx="5.354" cy="5.354" r="3" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="CIRCLE-3" data-name="CIRCLE">
+    <circle cx="48.554" cy="71.154" r="3" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="CIRCLE-4" data-name="CIRCLE">
+    <circle cx="48.554" cy="5.354" r="3" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="LWPOLYLINE">
+    <rect x="14.204" y="8.004" width="31.5" height="60.5" rx="1.5" ry="1.5" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="LWPOLYLINE-2" data-name="LWPOLYLINE">
+    <rect x="1.354" y="1.354" width="51.2" height="73.8" rx="4" ry="4" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="LWPOLYLINE-3" data-name="LWPOLYLINE">
+    <rect x=".354" y=".354" width="53.2" height="75.8" rx="5" ry="5" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="LWPOLYLINE-4" data-name="LWPOLYLINE">
+    <rect x="14.204" y="8.004" width="31.5" height="60.5" rx="1.5" ry="1.5" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="CIRCLE-5" data-name="CIRCLE">
+    <circle cx="5.354" cy="71.154" r="1.75" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="CIRCLE-6" data-name="CIRCLE">
+    <circle cx="5.354" cy="5.354" r="1.75" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="CIRCLE-7" data-name="CIRCLE">
+    <circle cx="48.554" cy="5.354" r="1.75" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+  <g id="CIRCLE-8" data-name="CIRCLE">
+    <circle cx="48.554" cy="71.154" r="1.75" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".709"/>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+REVERSE GEOCACHE - FINAL PERFBOARD WIRING V2
+
+POWER
+=====
+LiPo +  -> Adafruit #6092 BAT/JST +
+LiPo -  -> Adafruit #6092 BAT/JST -
+
+Adafruit #6092 3V regulated output
+    -> Pololu VIN
+
+Pololu VOUT
+    -> ESP32 3V3
+    -> OLED VCC
+    -> GPS VCC/VIN
+
+Adafruit #6092 4.5V / unregulated load output
+    -> GH-S37D servo V+ ONLY
+
+COMMON GROUND
+=============
+Adafruit GND
+    -> Pololu GND
+    -> ESP32 GND
+    -> OLED GND
+    -> GPS GND
+    -> Servo GND
+    -> one side of SW1
+
+SIGNALS
+=======
+GPS TX       -> ESP32 GPIO16
+ESP32 GPIO17 -> GPS RX
+ESP32 GPIO21 -> OLED SDA
+ESP32 GPIO22 -> OLED SCL
+ESP32 GPIO25 -> Pololu OFF
+ESP32 GPIO26 -> Servo signal
+
+POWER / CONFIG BUTTON
+=====================
+Pololu A -> SW1 momentary N.O. -> GND
+Pololu B -> NO CONNECTION
+
+ESP32 GPIO27 -> D1 ANODE
+D1 CATHODE / STRIPED END -> Pololu A / SW1 node
+
+GPIO27 uses INPUT_PULLUP in firmware.
+
+NOT USED
+========
+Adafruit EN is not part of this topology.
+
+KEY RULE
+========
+The servo is the ONLY item powered from the Adafruit 4.5V / unregulated output.
+ESP32, OLED and GPS are powered from Pololu VOUT, which is fed by the Adafruit regulated 3.3V output.

@@ -1,0 +1,13 @@
+.pio
+
+# Visual Studio Code
+.vscode/*
+
+# Built Visual Studio Code Extensions
+*.vsix
+
+refactors/*
+servo_lock/*
+
+hardware/oled_cover.studio3
+hardware/servo-latch-geocache-box-servo-latch-model_files.zip
